@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Login Box -->
+  <div id="authBox" class="auth-box">
+
+    <h2>Student Login</h2>
+
+    <input type="text" id="username" placeholder="Username">
+
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="register()">Create Account</button>
+
+    <button onclick="login()">Login</button>
+
+  </div>
+
+  <!-- Main App -->
+  <div class="container" id="appBox" style="display: none;">
+
+    <h1>Student Task Manager</h1>
+
+    <button onclick="logout()">Logout</button>
+
+    <div class="task-form">
+
+      <input type="text" id="subject" placeholder="Subject Name">
+
+      <input type="text" id="task" placeholder="Task Title">
+
+      <input type="date" id="date">
+
+      <select id="status">
+        <option value="Not Started">Not Started</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Done">Done</option>
+      </select>
+
+      <button onclick="addTask()">Add Task</button>
+
+    </div>
+
+    <table>
+
+      <thead>
+        <tr>
+          <th>Subject</th>
+          <th>Task</th>
+          <th>Date</th>
+          <th>Status</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+
+      <tbody id="taskList"></tbody>
+
+    </table>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
